@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الذكاء الاصطناعي للمطورين: كيف يُساعد ChatGPT المبتدئين في فهم أكواد البرمجة</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 16px 12px 36px;
+      font-family: "Tahoma", "Segoe UI", Arial, sans-serif;
+      background-color: #f2f4f7;
+      color: #1f2937;
+      line-height: 1.8;
+      transition: background-color 0.35s ease;
+    }
+
+    body.alt-bg {
+      background-color: #ebe5f7;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, #1b436b, #163759);
+      color: #ffffff;
+      text-align: center;
+      padding: 28px 18px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 1.45rem;
+      line-height: 1.5;
+    }
+
+    .hero p {
+      margin: 0;
+      font-size: 0.98rem;
+      opacity: 0.95;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 20px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      text-align: center;
+    }
+
+    .student-info p {
+      margin: 8px 0;
+      font-size: 1rem;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: #163a5f;
+      font-size: 1.3rem;
+      border-bottom: 2px solid #cbd5e1;
+      padding-bottom: 8px;
+      text-align: center;
+    }
+
+    h3 {
+      margin: 16px 0 6px;
+      color: #1e56a0;
+      font-size: 1.05rem;
+      text-align: right;
+    }
+
+    .topic-card p {
+      text-align: center;
+      margin: 6px 0 12px;
+    }
+
+    p {
+      margin: 8px 0;
+      font-size: 0.98rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.95rem;
+    }
+
+    th {
+      background-color: #2c3e50;
+      color: #ffffff;
+      padding: 12px 10px;
+      border: 1px solid #2c3e50;
+      text-align: center;
+    }
+
+    td {
+      padding: 12px 10px;
+      border: 1px solid #cbd5e1;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    .interactive-card {
+      background-color: #eaf4ff;
+      border: 1.5px dashed #3b82f6;
+      text-align: center;
+    }
+
+    .interactive-card h2 {
+      border-bottom: none;
+      color: #1d4ed8;
+      margin-bottom: 14px;
+      padding-bottom: 0;
+    }
+
+    .btn {
+      display: block;
+      width: 220px;
+      max-width: 100%;
+      margin: 12px auto;
+      padding: 12px 16px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #ffffff;
+      background-color: #2b6cb0;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #1e4e8c;
+    }
+
+    #welcomeMsg {
+      margin: 12px auto;
+      font-weight: bold;
+      color: #15803d;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .refs {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+      text-align: center;
+    }
+
+    .refs li {
+      margin-bottom: 10px;
+    }
+
+    .refs a {
+      color: #1d4ed8;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .refs a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>الذكاء الاصطناعي للمطورين: كيف يُساعد ChatGPT المبتدئين في فهم أكواد البرمجة</h1>
+      <p>مرحباً بك في صفحة التكليف النهائي</p>
+    </header>
+
+    <section class="card student-info">
+      <p><strong>اسم الطالبة:</strong> رحاب السيد وهبه رزق حسانين</p>
+      <p><strong>الرقم الجامعي:</strong> 2503674</p>
+      <p><strong>رقم السكشن:</strong> 56</p>
+    </section>
+
+    <section class="card">
+      <h2>المقدمة</h2>
+      <p>
+        يشهد قطاع تكنولوجيا المعلومات وتطوير البرمجيات ثورة حقيقية بفضل تقنيات الذكاء الاصطناعي، حيث أصبحت لغات البرمجة ميسورة الوصول للمبتدئين بفضل مساعدي الذكاء الاصطناعي وعلى رأسهم نموذج ChatGPT من شركة OpenAI. ويُعد هذا النموذج بمثابة مُعلم شخصي متاح على مدار الساعة لتذليل صعوبات فهم رسائل الخطأ واستيعاب الخوارزميات واختصار وقت وجهد التعلم.
+      </p>
+    </section>
+
+    <section class="card topic-card">
+      <h2>عرض الموضوع</h2>
+
+      <h3>أولاً: الأهمية والدوافع</h3>
+      <p>
+        يُحدث الذكاء الاصطناعي تحولاً جذرياً في التعليم الذاتي من خلال توفير إجابات فورية ومخصصة لمستوى المبتدئ، مما يقلص الفجوة التعليمية ويساعده على تخطي عقبات البداية الصعبة عبر التعلم التفاعلي المستمر.
+      </p>
+
+      <h3>ثانياً: تبسيط وشرح الأكواد المعقدة</h3>
+      <p>
+        عندما يواجه المبتدئ كوداً برمجياً غير مفهوم، يقوم ChatGPT بتحليل الكود وتفكيكه إلى أجزاء بسيطة خطوة بخطوة، موضحاً دور كل دالة أو متغير بأسلوب سهل ومبسط.
+      </p>
+
+      <h3>ثالثاً: اكتشاف الأخطاء وتقديم أمثلة عملية</h3>
+      <p>
+        يساعد ChatGPT في تحليل رسائل الخطأ وتوضيح أسبابها وتقديم الحل الصحيح، بالإضافة إلى تحويل المفاهيم النظرية مثل الحلقات التكرارية والدوال إلى أمثلة عملية بلغات مثل Python وJavaScript.
+      </p>
+
+      <h3>رابعاً: التحديات والمخاطر</h3>
+      <p>
+        رغم فوائده الكبيرة، قد ينتج الذكاء الاصطناعي أحياناً أكواداً بها أخطاء منطقية (الهلوسة) أو ثغرات أمنية، كما أن الاعتماد المفرط عليه قد يُضعف مهارات التفكير النقدي وحل المشكلات لدى المبتدئ.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>جدول فوائد وتحديات الذكاء الاصطناعي</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>الفوائد</th>
+            <th>التحديات</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>تبسيط وشرح الأكواد</td>
+            <td>احتمالية حدوث الهلوسة</td>
+          </tr>
+          <tr>
+            <td>اكتشاف الأخطاء وتصحيحها</td>
+            <td>الاعتماد المفرط عليه</td>
+          </tr>
+          <tr>
+            <td>تقديم أمثلة وتحسين الكود</td>
+            <td>وجود ثغرات أمنية</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card interactive-card">
+      <h2>التفاعل الحي (JavaScript)</h2>
+      <button type="button" class="btn" id="welcomeBtn" onclick="showWelcome()">اضغط هنا للترحيب</button>
+      <p id="welcomeMsg"></p>
+      <button type="button" class="btn" id="themeBtn" onclick="toggleTheme()">تغيير لون الخلفية</button>
+    </section>
+
+    <section class="card">
+      <h2>الخاتمة</h2>
+      <p>
+        في الختام، يُعد ChatGPT أداة مساعدة ثورية للمبتدئين في عالم البرمجة؛ إذ يسهل فهم الأكواد ويسرع عملية التعلم. ومع ذلك، يجب استخدامه كمساعد ذكي مع الحرص على كتابة الكود يدوياً ومراجعته ودراسة الأساسيات البرمجية بعمق.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>المراجع</h2>
+      <ul class="refs">
+        <li><a href="https://openai.com/research/gpt-4" target="_blank" rel="noopener noreferrer">OpenAI - GPT-4 Technical Report •</a></li>
+        <li><a href="https://arxiv.org/abs/2005.14165" target="_blank" rel="noopener noreferrer">NeurIPS - Language Models are Few-Shot Learners •</a></li>
+        <li><a href="https://survey.stackoverflow.co/" target="_blank" rel="noopener noreferrer">Stack Overflow - Developer Survey (AI Tools) •</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <script>
+    function showWelcome() {
+      document.getElementById("welcomeMsg").textContent =
+        ".أهلاً بحضرتك يا دكتورة اتمنى ان تنال صفحة البحث اعجابك";
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle("alt-bg");
+    }
+  </script>
+</body>
+</html>
+      
